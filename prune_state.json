@@ -1,17 +1,14 @@
 {
  "greenhouse/hightouch": 1,
  "workday/morningstar/wd5/Americas": 1,
- "ashby/klarify": 5,
- "ashby/runa": 5,
- "ashby/scape": 5,
- "lever/deputy": 4,
- "ashby/mem0": 4,
- "ashby/tajir": 4,
- "ashby/airgoods": 3,
- "lever/nimbus": 3,
- "greenhouse/momence": 1,
- "ashby/new-story": 1,
- "greenhouse/taketwo": 1,
- "ashby/upflow": 1,
- "lever/vergesense": 1
+ "lever/deputy": 5,
+ "ashby/mem0": 5,
+ "ashby/tajir": 5,
+ "ashby/airgoods": 4,
+ "lever/nimbus": 4,
+ "greenhouse/momence": 2,
+ "ashby/new-story": 2,
+ "ashby/upflow": 2,
+ "lever/vergesense": 2,
+ "smartrecruiters/servicenow": 1
 }

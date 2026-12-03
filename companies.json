@@ -2360,11 +2360,6 @@
   "slug": "kla/wd1/Search"
  },
  {
-  "name": "Klarify",
-  "ats": "ashby",
-  "slug": "klarify"
- },
- {
   "name": "KnowBe4",
   "ats": "greenhouse",
   "slug": "knowbe4",
@@ -3853,11 +3848,6 @@
   "slug": "rubrik"
  },
  {
-  "name": "Runa",
-  "ats": "ashby",
-  "slug": "runa"
- },
- {
   "name": "Runway",
   "ats": "ashby",
   "slug": "runway"
@@ -3931,11 +3921,6 @@
   "name": "Scale AI",
   "ats": "greenhouse",
   "slug": "scaleai"
- },
- {
-  "name": "Scape",
-  "ats": "ashby",
-  "slug": "scape"
  },
  {
   "name": "Scribe",

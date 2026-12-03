@@ -71,6 +71,11 @@
   "slug": "kite"
  },
  {
+  "name": "Klarify",
+  "ats": "ashby",
+  "slug": "klarify"
+ },
+ {
   "name": "LAIKA",
   "ats": "greenhouse",
   "slug": "laika"
@@ -122,6 +127,11 @@
   "slug": "remi"
  },
  {
+  "name": "Runa",
+  "ats": "ashby",
+  "slug": "runa"
+ },
+ {
   "name": "Rutter",
   "ats": "ashby",
   "slug": "rutter"
@@ -130,6 +140,11 @@
   "name": "Sample",
   "ats": "greenhouse",
   "slug": "sample"
+ },
+ {
+  "name": "Scape",
+  "ats": "ashby",
+  "slug": "scape"
  },
  {
   "name": "Simplify",
