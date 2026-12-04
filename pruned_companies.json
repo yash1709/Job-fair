@@ -1,5 +1,10 @@
 [
  {
+  "name": "Airgoods",
+  "ats": "ashby",
+  "slug": "airgoods"
+ },
+ {
   "name": "Blaxel",
   "ats": "ashby",
   "slug": "blaxel"
@@ -110,6 +115,11 @@
   "name": "Netflix",
   "ats": "workday",
   "slug": "netflix/wd108/Netflix"
+ },
+ {
+  "name": "Nimbus",
+  "ats": "lever",
+  "slug": "nimbus"
  },
  {
   "name": "Orca",

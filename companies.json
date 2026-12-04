@@ -122,11 +122,6 @@
   "slug": "airbyte"
  },
  {
-  "name": "Airgoods",
-  "ats": "ashby",
-  "slug": "airgoods"
- },
- {
   "name": "Airtable",
   "ats": "greenhouse",
   "slug": "airtable"
@@ -2962,11 +2957,6 @@
   "name": "Nike",
   "ats": "workday",
   "slug": "nike/wd1/nke"
- },
- {
-  "name": "Nimbus",
-  "ats": "lever",
-  "slug": "nimbus"
  },
  {
   "name": "NoBroker",
