@@ -1202,11 +1202,6 @@
   "slug": "depot"
  },
  {
-  "name": "Deputy",
-  "ats": "lever",
-  "slug": "deputy"
- },
- {
   "name": "DevRev",
   "ats": "greenhouse",
   "slug": "devrev"
@@ -2678,11 +2673,6 @@
   "name": "Meesho",
   "ats": "lever",
   "slug": "meesho"
- },
- {
-  "name": "Mem0",
-  "ats": "ashby",
-  "slug": "mem0"
  },
  {
   "name": "Mercator",
@@ -4395,11 +4385,6 @@
   "name": "Tailor",
   "ats": "ashby",
   "slug": "tailor"
- },
- {
-  "name": "Tajir",
-  "ats": "ashby",
-  "slug": "tajir"
  },
  {
   "name": "Take-Two",

@@ -1,14 +1,11 @@
 {
  "greenhouse/hightouch": 1,
  "workday/morningstar/wd5/Americas": 1,
- "lever/deputy": 5,
- "ashby/mem0": 5,
- "ashby/tajir": 5,
- "ashby/airgoods": 4,
- "lever/nimbus": 4,
- "greenhouse/momence": 2,
- "ashby/new-story": 2,
- "ashby/upflow": 2,
- "lever/vergesense": 2,
- "smartrecruiters/servicenow": 1
+ "ashby/airgoods": 5,
+ "lever/nimbus": 5,
+ "greenhouse/momence": 3,
+ "ashby/new-story": 3,
+ "ashby/upflow": 3,
+ "lever/vergesense": 3,
+ "smartrecruiters/servicenow": 2
 }

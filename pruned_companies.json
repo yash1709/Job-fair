@@ -30,6 +30,11 @@
   "slug": "culdesac"
  },
  {
+  "name": "Deputy",
+  "ats": "lever",
+  "slug": "deputy"
+ },
+ {
   "name": "Dialpad",
   "ats": "greenhouse",
   "slug": "dialpad",
@@ -97,6 +102,11 @@
   "slug": "lingodotdev"
  },
  {
+  "name": "Mem0",
+  "ats": "ashby",
+  "slug": "mem0"
+ },
+ {
   "name": "Netflix",
   "ats": "workday",
   "slug": "netflix/wd108/Netflix"
@@ -160,6 +170,11 @@
   "name": "Subsets",
   "ats": "ashby",
   "slug": "subsets"
+ },
+ {
+  "name": "Tajir",
+  "ats": "ashby",
+  "slug": "tajir"
  },
  {
   "name": "Teleo",
