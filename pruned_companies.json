@@ -112,9 +112,19 @@
   "slug": "mem0"
  },
  {
+  "name": "Momence",
+  "ats": "greenhouse",
+  "slug": "momence"
+ },
+ {
   "name": "Netflix",
   "ats": "workday",
   "slug": "netflix/wd108/Netflix"
+ },
+ {
+  "name": "New Story",
+  "ats": "ashby",
+  "slug": "new-story"
  },
  {
   "name": "Nimbus",
@@ -190,6 +200,16 @@
   "name": "Teleo",
   "ats": "lever",
   "slug": "teleo"
+ },
+ {
+  "name": "Upflow",
+  "ats": "ashby",
+  "slug": "upflow"
+ },
+ {
+  "name": "VergeSense",
+  "ats": "lever",
+  "slug": "vergesense"
  },
  {
   "name": "Vorticity",
