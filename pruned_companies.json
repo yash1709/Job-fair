@@ -177,6 +177,11 @@
   "slug": "scape"
  },
  {
+  "name": "ServiceNow",
+  "ats": "smartrecruiters",
+  "slug": "servicenow"
+ },
+ {
   "name": "Simplify",
   "ats": "ashby",
   "slug": "simplify"

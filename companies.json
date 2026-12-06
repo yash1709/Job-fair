@@ -3923,11 +3923,6 @@
   "slug": "sentry"
  },
  {
-  "name": "ServiceNow",
-  "ats": "smartrecruiters",
-  "slug": "servicenow"
- },
- {
   "name": "ServiceTitan",
   "ats": "workday",
   "slug": "servicetitan/wd1/ServiceTitan"
