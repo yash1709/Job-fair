@@ -10,6 +10,11 @@
   "slug": "blaxel"
  },
  {
+  "name": "CaptivateIQ",
+  "ats": "lever",
+  "slug": "captivateiq"
+ },
+ {
   "name": "Clearly AI",
   "ats": "ashby",
   "slug": "clearly-ai"
@@ -150,6 +155,11 @@
   "name": "ReadMe",
   "ats": "ashby",
   "slug": "readme"
+ },
+ {
+  "name": "Reflex",
+  "ats": "greenhouse",
+  "slug": "reflex"
  },
  {
   "name": "Remi",

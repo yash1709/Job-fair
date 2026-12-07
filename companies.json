@@ -677,11 +677,6 @@
   "slug": "capsule"
  },
  {
-  "name": "CaptivateIQ",
-  "ats": "lever",
-  "slug": "captivateiq"
- },
- {
   "name": "Capy",
   "ats": "ashby",
   "slug": "capy"
@@ -3681,11 +3676,6 @@
   "name": "refine",
   "ats": "ashby",
   "slug": "refine"
- },
- {
-  "name": "Reflex",
-  "ats": "greenhouse",
-  "slug": "reflex"
  },
  {
   "name": "Reform",
