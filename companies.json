@@ -1192,6 +1192,11 @@
   "slug": "depot"
  },
  {
+  "name": "Deputy",
+  "ats": "lever",
+  "slug": "deputy"
+ },
+ {
   "name": "DevRev",
   "ats": "greenhouse",
   "slug": "devrev"
@@ -2402,6 +2407,11 @@
   "slug": "lago"
  },
  {
+  "name": "LAIKA",
+  "ats": "greenhouse",
+  "slug": "laika"
+ },
+ {
   "name": "Lance",
   "ats": "ashby",
   "slug": "lance"
@@ -3196,6 +3206,11 @@
   "slug": "paradigm"
  },
  {
+  "name": "Paragon",
+  "ats": "ashby",
+  "slug": "paragon"
+ },
+ {
   "name": "Parallel",
   "ats": "ashby",
   "slug": "parallel"
@@ -3863,6 +3878,11 @@
   "slug": "salient"
  },
  {
+  "name": "Sample",
+  "ats": "greenhouse",
+  "slug": "sample"
+ },
+ {
   "name": "Samsara",
   "ats": "greenhouse",
   "slug": "samsara"
@@ -4101,6 +4121,11 @@
   "name": "Solva",
   "ats": "ashby",
   "slug": "solva"
+ },
+ {
+  "name": "Sorcerer",
+  "ats": "ashby",
+  "slug": "sorcerer"
  },
  {
   "name": "Spade",
@@ -4350,6 +4375,11 @@
   "name": "Tailor",
   "ats": "ashby",
   "slug": "tailor"
+ },
+ {
+  "name": "Tajir",
+  "ats": "ashby",
+  "slug": "tajir"
  },
  {
   "name": "Take-Two",

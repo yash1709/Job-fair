@@ -40,11 +40,6 @@
   "slug": "culdesac"
  },
  {
-  "name": "Deputy",
-  "ats": "lever",
-  "slug": "deputy"
- },
- {
   "name": "Dialpad",
   "ats": "greenhouse",
   "slug": "dialpad",
@@ -89,11 +84,6 @@
   "name": "Klarify",
   "ats": "ashby",
   "slug": "klarify"
- },
- {
-  "name": "LAIKA",
-  "ats": "greenhouse",
-  "slug": "laika"
  },
  {
   "name": "Lark",
@@ -142,11 +132,6 @@
   "slug": "orca"
  },
  {
-  "name": "Paragon",
-  "ats": "ashby",
-  "slug": "paragon"
- },
- {
   "name": "Pipekit",
   "ats": "ashby",
   "slug": "pipekit"
@@ -177,11 +162,6 @@
   "slug": "rutter"
  },
  {
-  "name": "Sample",
-  "ats": "greenhouse",
-  "slug": "sample"
- },
- {
   "name": "Scape",
   "ats": "ashby",
   "slug": "scape"
@@ -197,19 +177,9 @@
   "slug": "simplify"
  },
  {
-  "name": "Sorcerer",
-  "ats": "ashby",
-  "slug": "sorcerer"
- },
- {
   "name": "Subsets",
   "ats": "ashby",
   "slug": "subsets"
- },
- {
-  "name": "Tajir",
-  "ats": "ashby",
-  "slug": "tajir"
  },
  {
   "name": "Teleo",
