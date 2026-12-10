@@ -51,6 +51,12 @@
   "slug": "ekho"
  },
  {
+  "name": "Fastly",
+  "ats": "greenhouse",
+  "slug": "fastly",
+  "india_only": true
+ },
+ {
   "name": "Flux",
   "ats": "ashby",
   "slug": "flux"

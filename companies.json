@@ -1513,12 +1513,6 @@
   "slug": "farel"
  },
  {
-  "name": "Fastly",
-  "ats": "greenhouse",
-  "slug": "fastly",
-  "india_only": true
- },
- {
   "name": "Fathom",
   "ats": "ashby",
   "slug": "fathom"
