@@ -77,6 +77,11 @@
   "slug": "harman/wd3/HARMAN"
  },
  {
+  "name": "HockeyStack",
+  "ats": "ashby",
+  "slug": "hockeystack"
+ },
+ {
   "name": "Infera",
   "ats": "ashby",
   "slug": "infera"
