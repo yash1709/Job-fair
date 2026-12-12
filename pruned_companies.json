@@ -40,6 +40,11 @@
   "slug": "culdesac"
  },
  {
+  "name": "Deepnote",
+  "ats": "ashby",
+  "slug": "deepnote"
+ },
+ {
   "name": "Dialpad",
   "ats": "greenhouse",
   "slug": "dialpad",
@@ -173,6 +178,11 @@
   "slug": "rutter"
  },
  {
+  "name": "Sample",
+  "ats": "greenhouse",
+  "slug": "sample"
+ },
+ {
   "name": "Scape",
   "ats": "ashby",
   "slug": "scape"
@@ -188,6 +198,11 @@
   "slug": "simplify"
  },
  {
+  "name": "Spotify",
+  "ats": "lever",
+  "slug": "spotify"
+ },
+ {
   "name": "Subsets",
   "ats": "ashby",
   "slug": "subsets"
@@ -196,6 +211,11 @@
   "name": "Teleo",
   "ats": "lever",
   "slug": "teleo"
+ },
+ {
+  "name": "Tsenta",
+  "ats": "ashby",
+  "slug": "tsenta"
  },
  {
   "name": "Upflow",

@@ -1172,11 +1172,6 @@
   "slug": "deepgram"
  },
  {
-  "name": "Deepnote",
-  "ats": "ashby",
-  "slug": "deepnote"
- },
- {
   "name": "Deliveroo",
   "ats": "greenhouse",
   "slug": "deliveroo"
@@ -3867,11 +3862,6 @@
   "slug": "salient"
  },
  {
-  "name": "Sample",
-  "ats": "greenhouse",
-  "slug": "sample"
- },
- {
   "name": "Samsara",
   "ats": "greenhouse",
   "slug": "samsara"
@@ -4156,11 +4146,6 @@
   "name": "SpotDraft",
   "ats": "ashby",
   "slug": "spotdraft"
- },
- {
-  "name": "Spotify",
-  "ats": "lever",
-  "slug": "spotify"
  },
  {
   "name": "Sprinklr",
@@ -4593,11 +4578,6 @@
   "ats": "greenhouse",
   "slug": "truveta",
   "india_only": true
- },
- {
-  "name": "Tsenta",
-  "ats": "ashby",
-  "slug": "tsenta"
  },
  {
   "name": "Tuesday Labs",
