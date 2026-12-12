@@ -17,7 +17,7 @@
  },
  "apollo": {
   "ats": "ashby",
-  "jobs": 29,
+  "jobs": 28,
   "name": "Apollo",
   "reason": "board found on ashby, but nothing in it ties it to apollographql.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
@@ -53,7 +53,7 @@
  },
  "captivateiq": {
   "ats": "ashby",
-  "jobs": 17,
+  "jobs": 18,
   "name": "CaptivateIQ",
   "reason": "board found on ashby, but nothing in it ties it to captivateiq.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
@@ -93,12 +93,6 @@
   "name": "CrowdVolt",
   "reason": "board found on ashby, but nothing in it ties it to crowdvolt.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
- "current": {
-  "ats": "greenhouse",
-  "jobs": 4,
-  "name": "Current",
-  "reason": "board found on greenhouse, but nothing in it ties it to joincurrent.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
- },
  "dodo": {
   "ats": "ashby",
   "jobs": 6,
@@ -111,15 +105,21 @@
  },
  "fours": {
   "ats": "ashby",
-  "jobs": 6,
+  "jobs": 5,
   "name": "Fours",
   "reason": "board found on ashby, but nothing in it ties it to fours.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "insight": {
   "ats": "greenhouse",
-  "jobs": 8,
+  "jobs": 7,
   "name": "Insight",
   "reason": "board found on greenhouse, but nothing in it ties it to insightbrowser.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
+ },
+ "intelligence": {
+  "ats": "ashby",
+  "jobs": 5,
+  "name": "Intelligence",
+  "reason": "board found on ashby, but nothing in it ties it to intelligence.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "kite": {
   "ats": "ashby",
@@ -142,22 +142,28 @@
   "name": "Lotus",
   "reason": "board found on ashby, but nothing in it ties it to uselotus.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
+ "lucid-bots": {
+  "ats": "ashby",
+  "jobs": 1,
+  "name": "Lucid Bots",
+  "reason": "board found on ashby, but nothing in it ties it to lucidbots.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
+ },
+ "luminary": {
+  "ats": "ashby",
+  "jobs": 6,
+  "name": "Luminary",
+  "reason": "board found on ashby, but nothing in it ties it to meetluminary.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
+ },
+ "luminal": {
+  "ats": "ashby",
+  "jobs": 6,
+  "name": "Luminal",
+  "reason": "board found on ashby, but nothing in it ties it to luminal.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
+ },
  "lumi": {
   "ats": "smartrecruiters",
   "jobs": 3,
   "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
- },
- "luminal": {
-  "ats": "ashby",
-  "jobs": 5,
-  "name": "Luminal",
-  "reason": "board found on ashby, but nothing in it ties it to luminal.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
- },
- "luminary": {
-  "ats": "ashby",
-  "jobs": 7,
-  "name": "Luminary",
-  "reason": "board found on ashby, but nothing in it ties it to meetluminary.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "lyra": {
   "ats": "smartrecruiters",
@@ -176,21 +182,15 @@
   "name": "Moreta",
   "reason": "board found on ashby, but nothing in it ties it to moretapay.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
- "narrative": {
-  "ats": "ashby",
-  "jobs": 1,
-  "name": "Narrative",
-  "reason": "board found on ashby, but nothing in it ties it to trynarrative.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
- },
  "nectar": {
   "ats": "ashby",
-  "jobs": 21,
+  "jobs": 17,
   "name": "Nectar",
   "reason": "board found on ashby, but nothing in it ties it to nectarclimate.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "optimizely": {
   "ats": "smartrecruiters",
-  "jobs": 40,
+  "jobs": 42,
   "name": "Optimizely",
   "reason": "board found on smartrecruiters, but nothing in it ties it to optimizely.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
@@ -231,13 +231,13 @@
  },
  "sweetspot": {
   "ats": "ashby",
-  "jobs": 9,
+  "jobs": 10,
   "name": "Sweetspot",
   "reason": "board found on ashby, but nothing in it ties it to sweetspot.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "sycamore": {
   "ats": "ashby",
-  "jobs": 15,
+  "jobs": 13,
   "name": "Sycamore",
   "reason": "board found on ashby, but nothing in it ties it to mysycamore.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
@@ -249,20 +249,20 @@
  },
  "theo": {
   "ats": "ashby",
-  "jobs": 21,
+  "jobs": 20,
   "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
- },
- "tinfoil": {
-  "ats": "greenhouse",
-  "jobs": 3,
-  "name": "Tinfoil",
-  "reason": "board found on greenhouse, but nothing in it ties it to tinfoil.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "tolmo": {
   "ats": "ashby",
   "jobs": 11,
   "name": "Tolmo",
   "reason": "board found on ashby, but nothing in it ties it to tolmo.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
+ },
+ "valkai": {
+  "ats": "ashby",
+  "jobs": 17,
+  "name": "Valkai",
+  "reason": "board found on ashby, but nothing in it ties it to valkai.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "variance": {
   "ats": "ashby",
@@ -275,9 +275,14 @@
   "jobs": 1,
   "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
  },
+ "wabi": {
+  "ats": "ashby",
+  "jobs": 1,
+  "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
+ },
  "webflow": {
   "ats": "ashby",
-  "jobs": 31,
+  "jobs": 25,
   "name": "Webflow",
   "reason": "board found on ashby, but nothing in it ties it to webflow.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },

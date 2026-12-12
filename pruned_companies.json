@@ -35,11 +35,6 @@
   "slug": "coperniq"
  },
  {
-  "name": "Culdesac",
-  "ats": "lever",
-  "slug": "culdesac"
- },
- {
   "name": "Deepnote",
   "ats": "ashby",
   "slug": "deepnote"
@@ -54,12 +49,6 @@
   "name": "Ekho",
   "ats": "ashby",
   "slug": "ekho"
- },
- {
-  "name": "Fastly",
-  "ats": "greenhouse",
-  "slug": "fastly",
-  "india_only": true
  },
  {
   "name": "Flux",
@@ -133,11 +122,6 @@
   "slug": "netflix/wd108/Netflix"
  },
  {
-  "name": "New Story",
-  "ats": "ashby",
-  "slug": "new-story"
- },
- {
   "name": "Nimbus",
   "ats": "lever",
   "slug": "nimbus"
@@ -188,11 +172,6 @@
   "slug": "scape"
  },
  {
-  "name": "ServiceNow",
-  "ats": "smartrecruiters",
-  "slug": "servicenow"
- },
- {
   "name": "Simplify",
   "ats": "ashby",
   "slug": "simplify"
@@ -216,16 +195,6 @@
   "name": "Tsenta",
   "ats": "ashby",
   "slug": "tsenta"
- },
- {
-  "name": "Upflow",
-  "ats": "ashby",
-  "slug": "upflow"
- },
- {
-  "name": "VergeSense",
-  "ats": "lever",
-  "slug": "vergesense"
  },
  {
   "name": "Vorticity",

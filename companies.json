@@ -1107,6 +1107,11 @@
   "slug": "cubic/wd1/cubic_global_careers"
  },
  {
+  "name": "Culdesac",
+  "ats": "lever",
+  "slug": "culdesac"
+ },
+ {
   "name": "Culture Amp",
   "ats": "greenhouse",
   "slug": "cultureamp"
@@ -1506,6 +1511,12 @@
   "name": "Farel",
   "ats": "ashby",
   "slug": "farel"
+ },
+ {
+  "name": "Fastly",
+  "ats": "greenhouse",
+  "slug": "fastly",
+  "india_only": true
  },
  {
   "name": "Fathom",
@@ -2907,6 +2918,11 @@
   "india_only": true
  },
  {
+  "name": "New Story",
+  "ats": "ashby",
+  "slug": "new-story"
+ },
+ {
   "name": "Newfold Digital",
   "ats": "workday",
   "slug": "web/wd1/ExternalCareerSite"
@@ -3912,6 +3928,11 @@
   "slug": "sentry"
  },
  {
+  "name": "ServiceNow",
+  "ats": "smartrecruiters",
+  "slug": "servicenow"
+ },
+ {
   "name": "ServiceTitan",
   "ats": "workday",
   "slug": "servicetitan/wd1/ServiceTitan"
@@ -4645,6 +4666,11 @@
   "slug": "upcodes"
  },
  {
+  "name": "Upflow",
+  "ats": "ashby",
+  "slug": "upflow"
+ },
+ {
   "name": "UpKeep",
   "ats": "greenhouse",
   "slug": "upkeep"
@@ -4725,6 +4751,11 @@
   "name": "Verge Genomics",
   "ats": "ashby",
   "slug": "verge-genomics"
+ },
+ {
+  "name": "VergeSense",
+  "ats": "lever",
+  "slug": "vergesense"
  },
  {
   "name": "Veriff",
