@@ -1350,11 +1350,6 @@
   "slug": "edwards/wd5/EdwardsCareers"
  },
  {
-  "name": "Edwin",
-  "ats": "ashby",
-  "slug": "edwin"
- },
- {
   "name": "Elastic",
   "ats": "greenhouse",
   "slug": "elastic"
@@ -3751,11 +3746,6 @@
   "name": "Retell AI",
   "ats": "ashby",
   "slug": "retell-ai"
- },
- {
-  "name": "Retrofit",
-  "ats": "greenhouse",
-  "slug": "retrofit"
  },
  {
   "name": "Revel",

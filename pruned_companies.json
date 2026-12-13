@@ -46,6 +46,11 @@
   "india_only": true
  },
  {
+  "name": "Edwin",
+  "ats": "ashby",
+  "slug": "edwin"
+ },
+ {
   "name": "Ekho",
   "ats": "ashby",
   "slug": "ekho"
@@ -150,6 +155,11 @@
   "name": "Remi",
   "ats": "greenhouse",
   "slug": "remi"
+ },
+ {
+  "name": "Retrofit",
+  "ats": "greenhouse",
+  "slug": "retrofit"
  },
  {
   "name": "Runa",
