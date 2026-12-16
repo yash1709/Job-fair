@@ -61,6 +61,11 @@
   "slug": "flux"
  },
  {
+  "name": "Foresight",
+  "ats": "ashby",
+  "slug": "foresight"
+ },
+ {
   "name": "Genius",
   "ats": "greenhouse",
   "slug": "genius"
@@ -182,6 +187,12 @@
   "slug": "simplify"
  },
  {
+  "name": "Speechify",
+  "ats": "greenhouse",
+  "slug": "speechify",
+  "india_only": true
+ },
+ {
   "name": "Spotify",
   "ats": "lever",
   "slug": "spotify"
@@ -190,6 +201,11 @@
   "name": "Subsets",
   "ats": "ashby",
   "slug": "subsets"
+ },
+ {
+  "name": "Tajir",
+  "ats": "ashby",
+  "slug": "tajir"
  },
  {
   "name": "Teleo",
