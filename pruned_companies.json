@@ -5,6 +5,11 @@
   "slug": "airgoods"
  },
  {
+  "name": "Assemble",
+  "ats": "ashby",
+  "slug": "assemble"
+ },
+ {
   "name": "Blaxel",
   "ats": "ashby",
   "slug": "blaxel"
@@ -130,6 +135,11 @@
   "name": "Netflix",
   "ats": "workday",
   "slug": "netflix/wd108/Netflix"
+ },
+ {
+  "name": "New Story",
+  "ats": "ashby",
+  "slug": "new-story"
  },
  {
   "name": "Nimbus",
