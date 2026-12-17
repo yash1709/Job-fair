@@ -627,11 +627,6 @@
   "slug": "broadridge/wd5/Careers"
  },
  {
-  "name": "Brumby (Formerly GrazeMate)",
-  "ats": "ashby",
-  "slug": "brumby"
- },
- {
   "name": "Buildkite",
   "ats": "greenhouse",
   "slug": "buildkite"
@@ -4299,11 +4294,6 @@
   "name": "Swayable",
   "ats": "greenhouse",
   "slug": "swayable"
- },
- {
-  "name": "Sweep",
-  "ats": "ashby",
-  "slug": "sweep"
  },
  {
   "name": "Swiggy",

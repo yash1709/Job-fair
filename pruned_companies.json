@@ -10,6 +10,11 @@
   "slug": "blaxel"
  },
  {
+  "name": "Brumby (Formerly GrazeMate)",
+  "ats": "ashby",
+  "slug": "brumby"
+ },
+ {
   "name": "CaptivateIQ",
   "ats": "lever",
   "slug": "captivateiq"
@@ -201,6 +206,11 @@
   "name": "Subsets",
   "ats": "ashby",
   "slug": "subsets"
+ },
+ {
+  "name": "Sweep",
+  "ats": "ashby",
+  "slug": "sweep"
  },
  {
   "name": "Tajir",
