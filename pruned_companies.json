@@ -5,11 +5,6 @@
   "slug": "airgoods"
  },
  {
-  "name": "Assemble",
-  "ats": "ashby",
-  "slug": "assemble"
- },
- {
   "name": "Blaxel",
   "ats": "ashby",
   "slug": "blaxel"
@@ -54,11 +49,6 @@
   "ats": "greenhouse",
   "slug": "dialpad",
   "india_only": true
- },
- {
-  "name": "Edwin",
-  "ats": "ashby",
-  "slug": "edwin"
  },
  {
   "name": "Ekho",

@@ -335,6 +335,11 @@
   "slug": "aspora"
  },
  {
+  "name": "Assemble",
+  "ats": "ashby",
+  "slug": "assemble"
+ },
+ {
   "name": "Assembly",
   "ats": "ashby",
   "slug": "assembly"
@@ -1338,6 +1343,11 @@
   "name": "Edwards Lifesciences",
   "ats": "workday",
   "slug": "edwards/wd5/EdwardsCareers"
+ },
+ {
+  "name": "Edwin",
+  "ats": "ashby",
+  "slug": "edwin"
  },
  {
   "name": "Elastic",
