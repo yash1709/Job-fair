@@ -45,6 +45,11 @@
   "slug": "coperniq"
  },
  {
+  "name": "Coursera",
+  "ats": "greenhouse",
+  "slug": "coursera"
+ },
+ {
   "name": "Deepnote",
   "ats": "ashby",
   "slug": "deepnote"
