@@ -137,11 +137,6 @@
   "slug": "netflix/wd108/Netflix"
  },
  {
-  "name": "New Story",
-  "ats": "ashby",
-  "slug": "new-story"
- },
- {
   "name": "Nimbus",
   "ats": "lever",
   "slug": "nimbus"
@@ -170,11 +165,6 @@
   "name": "Remi",
   "ats": "greenhouse",
   "slug": "remi"
- },
- {
-  "name": "Retrofit",
-  "ats": "greenhouse",
-  "slug": "retrofit"
  },
  {
   "name": "Runa",

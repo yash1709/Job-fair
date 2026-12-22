@@ -2903,6 +2903,11 @@
   "india_only": true
  },
  {
+  "name": "New Story",
+  "ats": "ashby",
+  "slug": "new-story"
+ },
+ {
   "name": "Newfold Digital",
   "ats": "workday",
   "slug": "web/wd1/ExternalCareerSite"
@@ -3731,6 +3736,11 @@
   "name": "Retell AI",
   "ats": "ashby",
   "slug": "retell-ai"
+ },
+ {
+  "name": "Retrofit",
+  "ats": "greenhouse",
+  "slug": "retrofit"
  },
  {
   "name": "Revel",
