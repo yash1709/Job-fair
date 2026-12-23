@@ -2,10 +2,12 @@
  "greenhouse/hightouch": 1,
  "workday/morningstar/wd5/Americas": 1,
  "greenhouse/baubap": 1,
- "workday/kyndryl/wd5/KyndrylProfessionalCareers": 1,
+ "workday/kyndryl/wd5/KyndrylProfessionalCareers": 2,
  "workday/clarioclinical/wd1/clarioclinical_careers": 1,
- "greenhouse/smartasset": 4,
- "ashby/ambral": 2,
- "greenhouse/papa": 2,
- "ashby/aptible": 1
+ "greenhouse/smartasset": 5,
+ "ashby/ambral": 3,
+ "greenhouse/papa": 3,
+ "ashby/aptible": 2,
+ "ashby/new-story": 1,
+ "workday/servicetitan/wd1/ServiceTitan": 1
 }
