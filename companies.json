@@ -177,11 +177,6 @@
   "slug": "ambition"
  },
  {
-  "name": "Ambral",
-  "ats": "ashby",
-  "slug": "ambral"
- },
- {
   "name": "Ameriprise",
   "ats": "workday",
   "slug": "ameriprise/wd5/Ameriprise"
@@ -3179,11 +3174,6 @@
   "name": "Pantheon",
   "ats": "greenhouse",
   "slug": "pantheon"
- },
- {
-  "name": "Papa",
-  "ats": "greenhouse",
-  "slug": "papa"
  },
  {
   "name": "Paradigm",
