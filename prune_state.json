@@ -4,8 +4,9 @@
  "greenhouse/baubap": 1,
  "workday/kyndryl/wd5/KyndrylProfessionalCareers": 2,
  "workday/clarioclinical/wd1/clarioclinical_careers": 1,
- "ashby/aptible": 5,
- "ashby/new-story": 4,
- "workday/servicetitan/wd1/ServiceTitan": 1,
- "workday/mckesson/wd3/External_Careers": 1
+ "ashby/new-story": 5,
+ "workday/servicetitan/wd1/ServiceTitan": 2,
+ "workday/mckesson/wd3/External_Careers": 1,
+ "ashby/miro": 1,
+ "workday/warnerbros/wd5/global": 1
 }
