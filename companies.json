@@ -4033,6 +4033,11 @@
   "slug": "slope"
  },
  {
+  "name": "SmartAsset",
+  "ats": "ashby",
+  "slug": "smartasset"
+ },
+ {
   "name": "Smartcuts",
   "ats": "lever",
   "slug": "smartcuts"
