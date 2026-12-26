@@ -147,6 +147,11 @@
   "slug": "netflix/wd108/Netflix"
  },
  {
+  "name": "New Story",
+  "ats": "ashby",
+  "slug": "new-story"
+ },
+ {
   "name": "Nimbus",
   "ats": "lever",
   "slug": "nimbus"
