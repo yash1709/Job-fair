@@ -6,7 +6,7 @@
  },
  "alma": {
   "ats": "ashby",
-  "jobs": 27,
+  "jobs": 29,
   "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
  },
  "amboras": {
@@ -71,7 +71,7 @@
  },
  "complif": {
   "ats": "ashby",
-  "jobs": 7,
+  "jobs": 8,
   "name": "Complif",
   "reason": "board found on ashby, but nothing in it ties it to complif.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
@@ -92,15 +92,16 @@
   "jobs": 1,
   "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
  },
- "doe": {
-  "ats": "ashby",
-  "jobs": 3,
-  "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
- },
  "dodo": {
   "ats": "ashby",
   "jobs": 6,
   "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
+ },
+ "fluxcap": {
+  "ats": "ashby",
+  "jobs": 5,
+  "name": "FluxCap",
+  "reason": "board found on ashby, but nothing in it ties it to fluxcap.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
  "forge": {
   "ats": "ashby",
@@ -116,7 +117,7 @@
  },
  "gather": {
   "ats": "ashby",
-  "jobs": 3,
+  "jobs": 2,
   "name": "Gather",
   "reason": "board found on ashby, but nothing in it ties it to teamgather.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
@@ -170,16 +171,16 @@
   "name": "Luminal",
   "reason": "board found on ashby, but nothing in it ties it to luminal.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
  },
+ "lumi": {
+  "ats": "smartrecruiters",
+  "jobs": 3,
+  "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
+ },
  "luminary": {
   "ats": "ashby",
   "jobs": 7,
   "name": "Luminary",
   "reason": "board found on ashby, but nothing in it ties it to meetluminary.* (the company's website per YC) - possibly an unrelated company on the same slug; verify before adding to companies.json"
- },
- "lumi": {
-  "ats": "smartrecruiters",
-  "jobs": 3,
-  "reason": "slug shorter than 5 chars - higher risk of being an unrelated company's board"
  },
  "lyra": {
   "ats": "smartrecruiters",
